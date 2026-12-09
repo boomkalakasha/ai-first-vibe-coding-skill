@@ -1,6 +1,8 @@
 # Changelog
 
-## [Unreleased]
+## [1.4.0] - 2026-12-09
+
+### Changed
 
 - Add a domain-neutral architecture optimization reference for observable
   engineering harnesses, canonical document ownership, reference-based maps,
@@ -8,11 +10,20 @@
 - Strengthen necessary context, trustworthy reuse, re-anchoring and durable
   minimal records; separate goal semantics from action authority and retain
   unresolved-answer dependencies through handoff.
-- Separate module documentation coverage from per-module AI guides, make
-  learning scans explicit, and route substantial reports proportionally.
-- Add discriminating documented scenarios and align bilingual value highlights
-  and the Icarus harness Java scaffold companion link. Public version remains
-  1.3.3; these source changes do not claim a new release or measured performance.
+- Separate module documentation coverage from per-module AI guides, and route
+  substantial reports proportionally.
+- Reframe learning and feedback into a holistic AI collaboration distillation
+  and evolution loop (`AI 协作沉淀及进化` / `collabEvolutionSummary` /
+  `collabEvolutionCandidates` with legacy `skillUpdateSummary` compatibility):
+  scan four concrete dimensions across collaboration habits, workflow/toolchain
+  friction, rule/guidance drift, and user-maintained Skill audits
+  (`optimize`/`fix`/`harden`).
+- Add readable user-facing proposal cards/tables and structured 1–2 short-bullet
+  micro-footer templates for empty scans (replacing dense run-on paragraphs and
+  excluding always-on baseline rule files from the used Skills list), plus a
+  discriminating behavioral evaluation scenario.
+- Update bilingual README/quick-start packaging examples and release contract
+  tests for v1.4.0 without fabricating host runtime adoption or release state.
 
 ## [1.3.3] - 2026-09-15
 
@@ -221,6 +232,7 @@ All notable changes are documented here. The project follows Semantic Versioning
 - Optional GitHub open-source iteration and release profile.
 - Bilingual documentation, public governance files, validation, packaging, and CI.
 
+[1.4.0]: https://github.com/boomkalakasha/ai-first-vibe-coding-skill/compare/v1.3.3...v1.4.0
 [1.3.3]: https://github.com/boomkalakasha/ai-first-vibe-coding-skill/compare/v1.3.1...v1.3.3
 [1.3.2]: https://github.com/boomkalakasha/ai-first-vibe-coding-skill/compare/v1.3.1...v1.3.2
 [1.3.1]: https://github.com/boomkalakasha/ai-first-vibe-coding-skill/releases/tag/v1.3.1

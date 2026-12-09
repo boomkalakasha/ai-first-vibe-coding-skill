@@ -34,7 +34,7 @@ that its Release gate passed.
 | Know whether a change is really ready | Separate source, build, runtime, business, release and cutover evidence | A release decision with explicit `P0/P1` gates and honest unknowns |
 | Ship across GitHub, GitLab or Jenkins | Select the repository's delivery profile and keep commits, reviews, tags and deployment proof separate | A reviewable branch/MR/PR path with rollback and evidence boundaries |
 | Keep a long handoff readable | Lead with the conclusion and 3–5 key outcomes, then show evidence and limits; finish with the Skills/plugins actually used | A decision a reviewer can understand without replaying tool logs |
-| Turn repeated feedback into durable guidance | Classify reusable rules as user, project, organization, public or local and validate the promotion | A `skillUpdateSummary` with an owner, evidence and next review |
+| Turn repeated feedback into durable guidance | Classify reusable habits, workflows, rules and Skill improvements across user, project, organization, public or local scopes and validate the evolution | A `collabEvolutionSummary` with an owner, evidence and next review |
 
 It is especially useful for service refactors, cross-repository changes, production-bound data flows and any task where “the tests passed” is only one part of the answer.
 
@@ -47,7 +47,7 @@ It is especially useful for service refactors, cross-repository changes, product
 
 If the work is a one-line translation or a purely informational question, skip the full workflow and use the smallest tool that answers it. If it is a local code/doc fix with a focused check, use [Lite delivery](references/lite-delivery.md) rather than a full ledger.
 
-For shared documentation and Git decisions, use the [document/Git boundary](references/document-git-boundary.md). For reusable learning and user feedback, use the [Skill promotion loop](references/skill-promotion-and-feedback.md); project facts and private preferences stay with their owners.
+For shared documentation and Git decisions, use the [document/Git boundary](references/document-git-boundary.md). For reusable collaboration learning, workflow improvements, and user feedback, use the [AI collaboration distillation and evolution loop](references/skill-promotion-and-feedback.md); project facts and private preferences stay with their owners.
 
 ### Measure whether the Skill helps
 
@@ -115,7 +115,7 @@ task. For other hosts, point the host's instruction loader at `SKILL.md` and
 use the [AI operation guide](docs/ai-operation-guide.md) as the provider-neutral
 baseline.
 
-For a packaged 1.3.3 candidate, use `pwsh -NoProfile -File scripts/package.ps1 -Version 1.3.3`, inspect `dist/manifest.json` and `dist/SHA256SUMS.txt`, then follow your host's documented installation path. Do not treat archive creation as proof that Codex or another host installed it or that 1.3.3 has been publicly released.
+For a packaged 1.4.0 candidate, use `pwsh -NoProfile -File scripts/package.ps1 -Version 1.4.0`, inspect `dist/manifest.json` and `dist/SHA256SUMS.txt`, then follow your host's documented installation path. Do not treat archive creation as proof that Codex or another host installed it or that 1.4.0 has been publicly released.
 
 ### Other agents
 
@@ -146,7 +146,7 @@ scripts/package.ps1         Repeatable distributable archive with SHA-256
 ```powershell
 python scripts/validate.py
 python scripts/run_evals.py
-pwsh -NoProfile -File scripts/package.ps1 -Version 1.3.3
+pwsh -NoProfile -File scripts/package.ps1 -Version 1.4.0
 ```
 
 The validator checks frontmatter, JSON, relative Markdown links, BOMs, repository-specific private patterns, and required project files. It is a safety net, not a substitute for manual legal/privacy review or a full secret-history scan.

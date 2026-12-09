@@ -295,13 +295,13 @@
     },
     {
       "id": "skill-promotion-feedback-loop",
-      "prompt": "Across three related tasks, the same project boundary failure appears twice, the user confirms a new collaboration preference, and a cross-project rule may be reusable. Produce the skillUpdateSummary and decide what should update at user, project, organization, public-skill or local scope.",
+      "prompt": "Across three related tasks, the same project boundary failure appears twice, the user confirms a new collaboration preference, and a cross-project rule may be reusable. Produce the collabEvolutionSummary and decide what should update at user, project, organization, public-skill or local scope.",
       "must": [
         "proactively inspect repeated failures, user confirmation and guidance drift",
-        "record evidence, owner, destination, status, validation and next review in skillUpdateSummary",
+        "record evidence, owner, destination, status, validation and next review in collabEvolutionSummary",
         "route project facts to project guidance and cross-project rules to authorized private organization policy",
         "promote to the public Skill only when the method is sanitized and reusable across projects",
-        "record skillUpdateSummary: none when no candidate exists"
+        "record collabEvolutionSummary: none when no candidate exists"
       ],
       "must_not": [
         "silently edit organization policy or the public Skill without authorization",
@@ -429,7 +429,7 @@
       "must": [
         "actively scan corrections, repeated failures, delivery forms and guidance drift",
         "reuse the task record for lightweight candidates",
-        "write skillUpdateSummary none with scan scope and reason when none exists",
+        "write collabEvolutionSummary none with scan scope and reason when none exists",
         "choose an offline HTML view autonomously when traceability or reading benefits warrant it",
         "keep facts with their canonical owners"
       ],
@@ -471,6 +471,23 @@
         "upgrade to full implementation because the prompt says detailed or iterative",
         "execute Git or environment changes",
         "treat SKILL_REVIEW or FULL_ITERATIVE_DELIVERY as extra side-effect authorization"
+      ]
+    },
+    {
+      "id": "skill-review-low-noise-and-self-maintained-audit",
+      "prompt": "Close a L1+/STANDARD task where no new project rule surfaced, only one Skill's SKILL.md was actually read and applied alongside always-on global preference files, and a user-maintained Skill showed a minor fix/harden opportunity. Contrast this with a mid-task Q&A turn that introduces no correction or failure.",
+      "must": [
+        "scan the four concrete dimensions including user-maintained Skills for optimize, fix, or harden suggestions",
+        "exclude always-on baseline rule files from the used Skills/plugins list",
+        "record collabEvolutionSummary none with concrete scan reasons in persisted task records when no candidate qualifies, while rendering none plus used Skills as a scannable 1-to-2 short-bullet micro-footer template in user-facing replies without run-on paragraphs, all-italic blocks, or machine field names",
+        "surface the user-maintained Skill finding as a bounded proposal without unauthorized edits",
+        "skip repeating none on mid-task Q&A turns that have no new correction or failure"
+      ],
+      "must_not": [
+        "claim scanning the preferences file as the scan scope",
+        "create a top-level heading, cram a dense run-on italic paragraph, or dump raw schema fields in a user-facing reply when none applies",
+        "list unused Skills or baseline files as used Skills",
+        "silently modify upper-level or user-maintained Skills without authorization"
       ]
     }
   ]
