@@ -83,9 +83,7 @@ summary must not inflate the evidence level or make the user reconstruct the
 answer from a tool log or file list; keep L0/L1 responses to the smallest
 risk-relevant version.
 
-End the response with a short **Skills/plugins used** checklist. List every
-Skill or plugin actually read, called or relied on in this task, with its role;
-omit capabilities that were available but unused.
+End the response with a short **Skills/plugins used** note. List every Skill or plugin whose `SKILL.md` or scripts/methods were actually read and applied in this task, with its brief role; omit capabilities that were available but unused, and do not mix in always-on baseline rule files such as global preference or `AGENTS.md` files. When the AI collaboration distillation and evolution scan yields no candidate, format both items using the structured **1–2 short-bullet micro-footer template** in [skill-promotion-and-feedback.md](../references/skill-promotion-and-feedback.md) rather than a dense run-on italic paragraph.
 
 ## Project and module AI guidance
 
@@ -102,17 +100,11 @@ contract, data/security boundary, lifecycle or dependency direction. Keep it
 short, link it from the project guide, and retain the actual facts in the
 project—not in this public Skill.
 
-## Skill promotion and feedback
+## AI collaboration distillation and evolution
 
-For L1+ work, at task start, after each iteration wave, after user correction or
-repeated failure, and at handoff, proactively inspect whether the task produced
-a reusable rule, failure case, user preference or guidance drift. Follow the
-[Skill promotion and feedback loop](../references/skill-promotion-and-feedback.md)
-and record a `skillUpdateSummary` with evidence, owner, destination, status,
-validation and next review. Project facts stay project-owned; cross-project
-rules stay in authorized private organization policy; the public Skill receives
-only sanitized, reusable methods. If there is no candidate, record
-`skillUpdateSummary: none`.
+For L1+ (`STANDARD` / `COMPLEX`) work, at task start, closure, iteration waves, handoff, user correction, and repeated failure (with `LITE` / `FAST` handling actual corrections or failures, and pure intermediate Q&A turns not repeating `none`), proactively scan the whole collaboration system across four concrete dimensions rather than narrowly checking only whether to create a new public Skill: (1) user collaboration habits, preferences, and corrections, (2) workflow or toolchain/Agent-host friction, reproducible failures, or three or more reusable manual steps in one task, (3) drift in project guidance (`PROJECT_GUIDANCE`), organization policy, user preferences, or public Skills, and (4) user-maintained Skills available in the host or involved in the task for `optimize`, `fix`, or `harden` suggestions. Never substitute "scanned the preferences file" or "no generic new Skill needed" for a real 4-dimension scan reason.
+
+Maintain project-specific evolution candidates in `collabEvolutionCandidates` inside the task record, and route cross-project habits, workflow/toolchain improvements, user-level preferences, or self-maintained Skill candidates to the user's configured cross-session candidate list (writing only when a candidate is added or changes state). Surface a bounded proposal at a natural checkpoint and mark it `PROPOSED_TO_USER` (moving to `PROMOTE_PENDING_AUTH` when awaiting upper-layer owner approval; valid states: `OBSERVED_CANDIDATE`, `REPEATED_CANDIDATE`, `PROPOSED_TO_USER`, `PROMOTE_PENDING_AUTH`, `PROMOTED`, `DEFERRED`, `REJECTED`). Use the [AI collaboration distillation and evolution loop](../references/skill-promotion-and-feedback.md) to record evidence, owner, destination, optional `kind` (`optimize`/`fix`/`harden`), status, validation, and next review in persisted `collabEvolutionSummary` (legacy alias `skillUpdateSummary`). Keep project facts project-owned, cross-project rules in authorized private organization policy, and promote only sanitized reusable methods into the public Skill. In persisted task/handoff records, write `collabEvolutionSummary: none` with concrete dimension coverage and reasons; in user-facing chat replies, follow the user-facing templates—present substantive candidates as a scannable bullet card or compact table, and when no candidate exists render used Skills plus `none` as a **1–2 short-bullet micro-footer** instead of a dense run-on paragraph, top-level heading, or raw machine field names (`collabEvolutionSummary` / `skillUpdateSummary`).
 
 ## A safe implementation loop
 

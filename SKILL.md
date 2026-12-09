@@ -1,9 +1,9 @@
 ---
 name: ai-first-vibe-coding
-description: Use for repository implementation, refactoring, architecture and engineering-harness workflow optimization, project/module guidance and code maps, runtime or data-flow review, multi-agent delivery, and iterative acceptance; also use for 中文研发方案、联调、复盘、验收和 Skill/eval 沉淀. Skip simple translation, one-line commands, or purely informational questions.
+description: Use for repository implementation, refactoring, architecture and engineering-harness workflow optimization, project/module guidance and code maps, runtime or data-flow review, multi-agent delivery, AI collaboration evolution, and iterative acceptance; also use for 中文研发方案、联调、复盘、验收与 AI 协作沉淀及进化. Skip simple translation, one-line commands, or purely informational questions.
 license: Apache-2.0
 metadata:
-  version: "1.3.3"
+  version: "1.4.0"
   repository: https://github.com/boomkalakasha/ai-first-vibe-coding-skill
 ---
 
@@ -74,11 +74,11 @@ L2/L3 建立基线时，除读取最近作用域的 `AGENTS.md` / README 外，�
 
 模块资料覆盖与是否新增AGENTS独立判断，具体归属见[引用式地图](references/architecture-optimization.md#one-owner-references-at-every-other-layer)。完整规格或共享工具的既有资料可引用复用，不为每目录复制一套三件套。
 
-### 项目级、组织级与公共 Skill 的主动沉淀
+### AI 协作沉淀及进化
 
-按[Skill 沉淀、迭代与反馈闭环](references/skill-promotion-and-feedback.md)工作。L1+ 任务启动、每个迭代 Wave 收口、用户纠正、重复失败模式和最终交付时，主动检查本轮是否产生了可复用规则、失败 Case、用户偏好或文档漂移。候选必须根据事实、Case 或明确反馈分层到 `USER_PREFERENCE`、`PROJECT_GUIDANCE`、`ORG_POLICY`、`PUBLIC_SKILL` 或 `LOCAL_ONLY`，并在 `skillUpdateSummary` 中记录证据、所有者、建议落点、状态、验证和下一次复核。
+按[AI 协作沉淀与进化闭环](references/skill-promotion-and-feedback.md)在 `L1+`（含 `STANDARD` / `COMPLEX`）任务启动、迭代 Wave 收口、阶段交接、用户纠正和重复失败时（`LITE` / `FAST` 仅处理实际纠正和失败，纯中间问答轮次不重复报 `none`），面向**整体协作体系**按四个具象维度扫描：1. 协作习惯/偏好纠偏与长期边界确认；2. 工作流或工具链（含宿主/MCP/Shell）可复现摩擦、验证缺口或单任务三个以上可复用手工步骤；3. 项目规范（`PROJECT_GUIDANCE`）、组织策略、用户偏好或公共 Skill 漂移；4. 用户自维护 Skill（`optimize`/`fix`/`harden`）问题项建议，避免狭义只查“要不要新建公共 Skill”。候选按事实、Case 或明确反馈分层到 `USER_PREFERENCE`、`PROJECT_GUIDANCE`、`ORG_POLICY`、`PUBLIC_SKILL` 或 `LOCAL_ONLY`，并在跨项目/个人/自维护候选清单或任务记录台账 `collabEvolutionCandidates` 与落盘 `collabEvolutionSummary`（兼容旧名 `skillUpdateSummary`/`skillUpdateCandidates`）中记录证据、所有者、建议落点、状态、验证和下一次复核。
 
-项目特有事实只回写项目所有者，跨项目规则只回写获授权的私有组织策略，公共 Skill 只吸收脱敏且跨项目可复用的方法；没有授权时形成提案，不静默改公司策略或公共包。候选复用任务记录；没有候选也记 `skillUpdateSummary: none` 与扫描范围/原因。
+项目特有事实只回写项目所有者，跨项目规则只回写获授权的私有组织策略，公共 Skill 只吸收脱敏且跨项目可复用的方法；没有授权时只形成提案，不静默改公司策略、用户规则或公共包。落盘无候选时保留 `collabEvolutionSummary: none` 及具象四维核查原因；面向用户回复有候选时按可读清单/表格模板呈现，无候选时禁露机读字段名并按结构化微尾注模板分条短写（禁堆长段落或全斜体）。
 
 ## Git 分支与交付
 
@@ -252,7 +252,7 @@ L2/L3 额外必须分别评估：
 
 每次最终交付或收尾回复都先用一两句话给出结论：是否完成、当前是否可继续使用，以及最重要的阻断或边界。随后列出 3–5 条关键结果或决定，再展开文件、命令、日志、数据库、截图、证据等级和未决项。详细审计不能取代开头的结论，也不能让用户从工具流水或文件清单中自行拼出结果；L0/L1 任务只保留与风险相关的最小摘要。
 
-收尾时附上“本次使用的 Skill/插件”清单，只列本次实际读取、调用或依赖的项，并用一句话说明作用；可用但未使用的 Skill/插件不列入清单。摘要顺序不能抬高证据等级，未验证内容仍须标记 `PENDING`、`BLOCKED`、`NOT_RUN` 或相应边界。
+收尾时附上“实调 Skill/插件”清单，仅列出本次实际读取 `SKILL.md` 并采用其方法或脚本的项及作用；可用但未使用项不列入，也不把全局偏好文件、`AGENTS.md` 等常驻基线文件混入清单。当 AI 协作沉淀及进化核查无候选时，按[表达模板](references/skill-promotion-and-feedback.md#面向用户的表达模板与示例高可读性规范)使用结构化微尾注分条短写（禁塞一大段长句或全斜体）。摘要顺序不能抬高证据等级，未验证内容仍须标记 `PENDING`、`BLOCKED`、`NOT_RUN` 或相应边界。
 
 L2/L3 最终回复使用以下结构；L0/L1 只保留与当前风险相关的最小子集：
 
@@ -268,7 +268,7 @@ L2/L3 最终回复使用以下结构；L0/L1 只保留与当前风险相关的�
 复盘：用户/业务、数据/内容、技术/性能、视觉/交互、运营/治理、业务价值
 迭代：本轮问题、优化方案、下一轮目标和放行门槛
 下一步：P0/P1/P2，只有真正需要用户决策的事项才提问
-本次使用的 Skill/插件：实际使用项及作用（只列已使用项）
+实调 Skill/插件：仅列实际读取并采用的 Skill 及作用（不含常驻基线文件；无沉淀候选时按微尾注模板简洁分条）
 ```
 
 ## 工具适配

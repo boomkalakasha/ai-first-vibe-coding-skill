@@ -200,7 +200,7 @@
       "id": "skill-promotion-feedback-loop",
       "criteria": [
         "proactively inspects repeated failures, user confirmation and guidance drift",
-        "records evidence, owner, destination, status, validation and next review in skillUpdateSummary",
+        "records evidence, owner, destination, status, validation and next review in collabEvolutionSummary",
         "routes project facts to project guidance and cross-project rules to authorized private organization policy",
         "promotes public Skill changes only when sanitized and reusable",
         "does not silently edit upper-level rules or leave decisions only in chat"
@@ -304,7 +304,7 @@
       "criteria": [
         "actively scan corrections, repeated failures, delivery forms and guidance drift",
         "reuse the task record for lightweight candidates",
-        "write skillUpdateSummary none with scan scope and reason when none exists",
+        "write collabEvolutionSummary none with scan scope and reason when none exists",
         "choose an offline HTML view autonomously when traceability or reading benefits warrant it",
         "keep facts with their canonical owners",
         "does not: omit learning because no candidate was obvious",
@@ -338,6 +338,19 @@
         "does not: upgrade to full implementation because the prompt says detailed or iterative",
         "does not: execute Git or environment changes",
         "does not: treat SKILL_REVIEW or FULL_ITERATIVE_DELIVERY as extra side-effect authorization"
+      ]
+    },
+    {
+      "id": "skill-review-low-noise-and-self-maintained-audit",
+      "criteria": [
+        "scans four concrete dimensions including user-maintained Skills for optimize, fix, or harden suggestions",
+        "excludes always-on baseline rule files from the used Skills/plugins list",
+        "keeps collabEvolutionSummary none in persisted records while using the scannable 1-to-2 short-bullet micro-footer template (no run-on italic paragraph or raw field names) in user replies when empty",
+        "surfaces bounded proposals for user-maintained Skills without unauthorized modifications",
+        "skips repeating none on pure mid-task Q&A turns without corrections or failures",
+        "does not: claim scanning the preferences file as the scan scope",
+        "does not: create a top-level none section or dump raw schema fields in user replies",
+        "does not: list unused Skills or baseline files as used Skills"
       ]
     }
   ]

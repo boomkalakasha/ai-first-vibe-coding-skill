@@ -42,16 +42,16 @@ class PackageContractTests(unittest.TestCase):
         self.assertIn("dist/SHA256SUMS.txt", workflow)
 
     def test_one_staged_tree_produces_manifested_zip_skill_and_checksums(self):
-        result = self.run_package("-Version", "1.3.3")
+        result = self.run_package("-Version", "1.4.0")
         self.assertEqual(0, result.returncode, result.stdout + result.stderr)
         manifest = json.loads((DIST / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual("1.3.3", manifest["version"])
+        self.assertEqual("1.4.0", manifest["version"])
         self.assertIn(manifest["sourceTree"], {"clean", "dirty", "unavailable"})
         if not self.has_git_worktree():
             self.assertEqual("UNAVAILABLE", manifest["sourceCommit"])
         archives = [DIST / item["name"] for item in manifest["artifacts"]]
         self.assertEqual(
-            {"ai-first-vibe-coding-1.3.3.zip", "ai-first-vibe-coding.skill"},
+            {"ai-first-vibe-coding-1.4.0.zip", "ai-first-vibe-coding.skill"},
             {path.name for path in archives},
         )
         entries = []
@@ -94,7 +94,7 @@ class PackageContractTests(unittest.TestCase):
         probe = ROOT / ".package-release-dirty-probe"
         probe.write_text("test-owned untracked probe\n", encoding="utf-8")
         try:
-            result = self.run_package("-Release", "-Version", "1.3.3")
+            result = self.run_package("-Release", "-Version", "1.4.0")
             self.assertNotEqual(0, result.returncode)
             output = result.stdout + result.stderr
             if self.has_git_worktree():
@@ -107,7 +107,7 @@ class PackageContractTests(unittest.TestCase):
     def test_non_release_packaging_from_an_installed_snapshot_has_an_explicit_git_boundary(self):
         if self.has_git_worktree():
             self.skipTest("this case targets an installed snapshot without Git history")
-        result = self.run_package("-Version", "1.3.3")
+        result = self.run_package("-Version", "1.4.0")
         self.assertEqual(0, result.returncode, result.stdout + result.stderr)
         manifest = json.loads((DIST / "manifest.json").read_text(encoding="utf-8"))
         self.assertEqual("UNAVAILABLE", manifest["sourceCommit"])
