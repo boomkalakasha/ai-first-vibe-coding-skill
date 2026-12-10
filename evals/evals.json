@@ -475,18 +475,22 @@
     },
     {
       "id": "skill-review-low-noise-and-self-maintained-audit",
-      "prompt": "Close a L1+/STANDARD task where no new project rule surfaced, only one Skill's SKILL.md was actually read and applied alongside always-on global preference files, and a user-maintained Skill showed a minor fix/harden opportunity. Contrast this with a mid-task Q&A turn that introduces no correction or failure.",
+      "prompt": "Close a L1+/STANDARD task where no new project rule surfaced, only one user-maintained Skill's SKILL.md was actually read and applied alongside always-on global preference files, and executing that used Skill showed a minor fix/harden opportunity while another unrelated Skill remained unused. Contrast this with a mid-task Q&A turn that introduces no correction or failure.",
       "must": [
-        "scan the four concrete dimensions including user-maintained Skills for optimize, fix, or harden suggestions",
+        "scan the four concrete dimensions including a retrospective on the actual execution experience of Skills used in the task (especially user-maintained Skills) for optimize, fix, or harden suggestions",
         "exclude always-on baseline rule files from the used Skills/plugins list",
-        "record collabEvolutionSummary none with concrete scan reasons in persisted task records when no candidate qualifies, while rendering none plus used Skills as a scannable 1-to-2 short-bullet micro-footer template in user-facing replies without run-on paragraphs, all-italic blocks, or machine field names",
-        "surface the user-maintained Skill finding as a bounded proposal without unauthorized edits",
+        "record collabEvolutionSummary none with concrete scan reasons in persisted task records when no candidate qualifies, while rendering AI 协作沉淀及进化建议 plus used Skills as two separate bullets (forbidding single-line pipe joins whenever at least one Skill was used) without run-on paragraphs, all-italic blocks, or machine field names",
+        "frame the evolution footer around actionable improvement suggestions across the four dimensions rather than whether Skill files were edited in this chat",
+        "surface the used-Skill execution finding as a bounded proposal without unauthorized edits",
         "skip repeating none on mid-task Q&A turns that have no new correction or failure"
       ],
       "must_not": [
         "claim scanning the preferences file as the scan scope",
+        "join the used Skills bullet and AI 协作沉淀及进化建议 with a pipe on one line when at least one Skill was used",
+        "output boilerplate process disclaimers or cross-chat buck-passing such as no Skill was added or modified, follow existing conventions, or defer rule iteration to another chat",
         "create a top-level heading, cram a dense run-on italic paragraph, or dump raw schema fields in a user-facing reply when none applies",
         "list unused Skills or baseline files as used Skills",
+        "perform unprompted audits of unrelated Skills unused in the task",
         "silently modify upper-level or user-maintained Skills without authorization"
       ]
     }

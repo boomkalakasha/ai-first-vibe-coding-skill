@@ -66,7 +66,7 @@
 命令、证据等级、限制和详细审计材料。摘要不能抬高证据等级，也不能让用户
 从工具流水或文件清单中自行拼出答案；L0/L1 只保留与风险相关的最小摘要。
 
-回复末尾附一份简短的“实调 Skill/插件”说明，仅列出本次实际读取 `SKILL.md` 并采用其方法或脚本的每个 Skill/插件及作用；可用但未使用的能力不列入，也不把全局偏好或 `AGENTS.md` 等常驻基线文件混入清单；当 AI 协作沉淀及进化核查无候选时，按[AI 协作沉淀与进化闭环](../references/skill-promotion-and-feedback.md)的**结构化微尾注模板**分条短写（1–2 条短句，禁堆长段落或全斜体）。
+回复末尾附一份简短的“实调 Skill/插件”说明，仅列出本次实际读取 `SKILL.md` 并采用其方法或脚本的每个 Skill/插件及作用；可用但未使用的能力不列入，也不把全局偏好或 `AGENTS.md` 等常驻基线文件混入清单；当 AI 协作沉淀及进化建议核查无新增改进点时，按[AI 协作沉淀与进化闭环](../references/skill-promotion-and-feedback.md)的**结构化微尾注模板**呈现（已调用≥1个 Skill 时必须拆成两行，严禁用 `|` 合并，且禁用“本轮未新增或修改 Skill/沿用既有规范/交由其他对话跟进”等过程免责套话）。
 
 ## 项目与模块 AI 引导
 
@@ -80,11 +80,11 @@
 才新增模块级引导；保持简短、从根引导链接，并把实际项目事实保留在项目内，不要写回
 公开 Skill。
 
-## AI 协作沉淀及进化
+## AI 协作沉淀及进化建议
 
-L1+（含 `STANDARD` / `COMPLEX`）任务启动、迭代 Wave 收口、交接、明确用户纠正和重复失败时（`LITE` / `FAST` 仅处理实际纠正和失败，纯中间问答轮次不重复输出 `none`），主动面向**整体协作体系**按四个具象维度扫描（避免狭义只查“要不要写成公共 Skill”）：1. 协作习惯或长期偏好确认/纠偏；2. 工作流或工具链（含宿主/MCP/Shell）可复现摩擦、验证缺口或单任务三个以上可复用手工步骤；3. 项目指南（`PROJECT_GUIDANCE`）、组织策略、用户偏好或公共 Skill 漂移；4. 当前涉及或宿主可用的用户自维护 Skill 是否有可优化（`optimize`）、修复（`fix`）或巩固（`harden`）建议。禁止以“已读取偏好文件”或“未发现通用新 Skill”充当核查原因。
+L1+（含 `STANDARD` / `COMPLEX`）任务启动、迭代 Wave 收口、交接、明确用户纠正和重复失败时（`LITE` / `FAST` 仅处理实际纠正和失败，纯中间问答轮次不重复输出 `none`），主动面向**整体协作体系**按四个具象维度扫描（避免狭义只查“要不要写成公共 Skill”）：1. 协作习惯或长期偏好确认/纠偏；2. 工作流或工具链（含宿主/MCP/Shell）可复现摩擦、验证缺口或单任务三个以上可复用手工步骤；3. 项目指南（`PROJECT_GUIDANCE`）、组织策略、用户偏好或公共 Skill 漂移；4. 基于本轮实际使用过的 Skill（尤其是用户自研/自维护 Skill）在执行过程中的实战经验，复盘是否有可优化（`optimize`）、修复（`fix`）或巩固（`harden`）的问题项建议（不对本轮未使用的 Skill 默认巡检）。禁止以“已读取偏好文件”或“未发现通用新 Skill”充当核查原因，也严禁使用“本轮未新增或修改 Skill”“沿用既有规范”“将规则迭代交由其他对话跟进”等过程免责或跨对话甩锅套话（该项回答的是“四维是否沉淀出具体改进建议”，不是“本轮有没有改动 Skill 文件”）。
 
-项目专属进化候选维护在任务记录的 `collabEvolutionCandidates` 台账，跨项目协作习惯、偏好、工作流或自维护 Skill 候选记入用户配置的跨会话候选清单（仅新增或状态变更时写入）。按[AI 协作沉淀与进化闭环](../references/skill-promotion-and-feedback.md)在落盘 `collabEvolutionSummary`（兼容旧名 `skillUpdateSummary`）中记录证据、所有者、建议落点、可选 `kind`、状态（`OBSERVED_CANDIDATE` / `REPEATED_CANDIDATE` / `PROPOSED_TO_USER` / `PROMOTE_PENDING_AUTH` / `PROMOTED` / `DEFERRED` / `REJECTED`）、验证方式和下一次复核。项目事实只回写项目所有者，跨项目规则只写入获授权的私有组织策略，公共 Skill 只吸收脱敏且可复用的方法。任务或交接记录无候选时保留 `collabEvolutionSummary: none` 及具象四维核查原因；面向用户的聊天回复严格按参考中的表达模板呈现——有实质进化建议时单列短字段清单或紧凑表格提案，无候选时不单开平级大标题、不暴露机读字段名，并用 1–2 条短句的**结构化微尾注**呈现（禁挤成一大段全斜体长句）。
+项目专属进化候选维护在任务记录的 `collabEvolutionCandidates` 台账，跨项目协作习惯、偏好、工作流或本轮已用 Skill 复盘候选记入用户配置的跨会话候选清单（仅新增或状态变更时写入）。按[AI 协作沉淀与进化闭环](../references/skill-promotion-and-feedback.md)在落盘 `collabEvolutionSummary`（兼容旧名 `skillUpdateSummary`）中记录证据、所有者、建议落点、可选 `kind`、状态（`OBSERVED_CANDIDATE` / `REPEATED_CANDIDATE` / `PROPOSED_TO_USER` / `PROMOTE_PENDING_AUTH` / `PROMOTED` / `DEFERRED` / `REJECTED`）、验证方式和下一次复核。项目事实只回写项目所有者，跨项目规则只写入获授权的私有组织策略，公共 Skill 只吸收脱敏且可复用的方法。任务或交接记录无候选时保留 `collabEvolutionSummary: none` 及具象四维核查原因；面向用户的聊天回复严格按参考中的表达模板呈现——有实质进化建议时单列短字段清单或紧凑表格提案，无新增建议时不单开平级大标题、不暴露机读字段名，并用`AI 协作沉淀及进化建议`微尾注呈现（已调用≥1个 Skill 时必须拆成两行、严禁用`|`合并，禁挤成一大段全斜体长句）。
 
 ## 安全的实现闭环
 

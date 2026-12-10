@@ -1,5 +1,29 @@
 # Changelog
 
+## [1.4.1] - 2026-12-10
+
+### Changed
+
+- Scope the fourth collaboration-evolution scan dimension to actual execution
+  experience of Skills used in the current task (including user-maintained
+  Skills) for `optimize`/`fix`/`harden` suggestions, avoiding unprompted audits
+  of unrelated unused Skills.
+- Upgrade the user-facing label and micro-footer framing to
+  `AI 协作沉淀及进化建议` so endings answer whether actionable improvement
+  suggestions emerged rather than whether Skill files were edited in the
+  current chat; mandate two separate bullets whenever one or more Skills were
+  used (forbidding single-line `|` joins), and ban process/buck-passing
+  boilerplate disclaimers such as `本轮未新增或修改 Skill`, `沿用既有规范`, or
+  `交由其他对话跟进`.
+- Clarify generic browser reuse and one-off tab cleanup guidance in
+  `references/skill-routing.md` (inspect open reusable browser windows,
+  managed tab groups, and single shared daemon state before launching; clean up
+  agent-opened tabs on one-off completion without closing user daily or bound
+  tabs).
+- Strengthen the `skill-review-low-noise-and-self-maintained-audit` evaluation
+  scenario and rubric, and bump `1.4.1` packaging examples and release contract
+  tests.
+
 ## [1.4.0] - 2026-12-09
 
 ### Changed
@@ -232,6 +256,7 @@ All notable changes are documented here. The project follows Semantic Versioning
 - Optional GitHub open-source iteration and release profile.
 - Bilingual documentation, public governance files, validation, packaging, and CI.
 
+[1.4.1]: https://github.com/boomkalakasha/ai-first-vibe-coding-skill/compare/v1.4.0...v1.4.1
 [1.4.0]: https://github.com/boomkalakasha/ai-first-vibe-coding-skill/compare/v1.3.3...v1.4.0
 [1.3.3]: https://github.com/boomkalakasha/ai-first-vibe-coding-skill/compare/v1.3.1...v1.3.3
 [1.3.2]: https://github.com/boomkalakasha/ai-first-vibe-coding-skill/compare/v1.3.1...v1.3.2

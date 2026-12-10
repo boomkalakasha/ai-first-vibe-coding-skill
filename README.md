@@ -115,7 +115,7 @@ task. For other hosts, point the host's instruction loader at `SKILL.md` and
 use the [AI operation guide](docs/ai-operation-guide.md) as the provider-neutral
 baseline.
 
-For a packaged 1.4.0 candidate, use `pwsh -NoProfile -File scripts/package.ps1 -Version 1.4.0`, inspect `dist/manifest.json` and `dist/SHA256SUMS.txt`, then follow your host's documented installation path. Do not treat archive creation as proof that Codex or another host installed it or that 1.4.0 has been publicly released.
+For a packaged 1.4.1 candidate, use `pwsh -NoProfile -File scripts/package.ps1 -Version 1.4.1`, inspect `dist/manifest.json` and `dist/SHA256SUMS.txt`, then follow your host's documented installation path. Do not treat archive creation as proof that Codex or another host installed it or that 1.4.1 has been publicly released.
 
 ### Other agents
 
@@ -146,7 +146,7 @@ scripts/package.ps1         Repeatable distributable archive with SHA-256
 ```powershell
 python scripts/validate.py
 python scripts/run_evals.py
-pwsh -NoProfile -File scripts/package.ps1 -Version 1.4.0
+pwsh -NoProfile -File scripts/package.ps1 -Version 1.4.1
 ```
 
 The validator checks frontmatter, JSON, relative Markdown links, BOMs, repository-specific private patterns, and required project files. It is a safety net, not a substitute for manual legal/privacy review or a full secret-history scan.

@@ -10,7 +10,7 @@
 
 ```powershell
 python scripts/validate.py
-pwsh -NoProfile -File scripts/package.ps1 -Version 1.4.0
+pwsh -NoProfile -File scripts/package.ps1 -Version 1.4.1
 Get-Content dist\SHA256SUMS.txt
 ```
 

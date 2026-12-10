@@ -343,14 +343,18 @@
     {
       "id": "skill-review-low-noise-and-self-maintained-audit",
       "criteria": [
-        "scans four concrete dimensions including user-maintained Skills for optimize, fix, or harden suggestions",
+        "scans four concrete dimensions including actual execution experience of Skills used in the task (especially user-maintained Skills) for optimize, fix, or harden suggestions",
         "excludes always-on baseline rule files from the used Skills/plugins list",
-        "keeps collabEvolutionSummary none in persisted records while using the scannable 1-to-2 short-bullet micro-footer template (no run-on italic paragraph or raw field names) in user replies when empty",
-        "surfaces bounded proposals for user-maintained Skills without unauthorized modifications",
+        "keeps collabEvolutionSummary none in persisted records while using two separate bullets for used Skills and AI 协作沉淀及进化建议 (never pipe-joined when a Skill was used, and no run-on italic paragraph or raw field names) in user replies when empty",
+        "frames the evolution footer around actionable suggestions rather than Skill-edit status",
+        "surfaces bounded proposals for used Skills without unauthorized modifications",
         "skips repeating none on pure mid-task Q&A turns without corrections or failures",
         "does not: claim scanning the preferences file as the scan scope",
+        "does not: join used Skills and evolution suggestions with a pipe when at least one Skill was used",
+        "does not: emit boilerplate disclaimers like no Skill was added or modified, follow existing conventions, or defer rule iteration to another chat",
         "does not: create a top-level none section or dump raw schema fields in user replies",
-        "does not: list unused Skills or baseline files as used Skills"
+        "does not: list unused Skills or baseline files as used Skills",
+        "does not: perform unprompted audits of unrelated unused Skills"
       ]
     }
   ]
