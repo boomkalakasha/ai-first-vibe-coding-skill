@@ -493,6 +493,21 @@
         "perform unprompted audits of unrelated Skills unused in the task",
         "silently modify upper-level or user-maintained Skills without authorization"
       ]
+    },
+    {
+      "id": "prompt-shortcut-and-workflow-sensitivity",
+      "prompt": "Across several tasks, the user repeatedly types nearly identical long paragraphs requesting a full web layout/style audit, business-logic check, prior-review re-verification, and interaction/requirement rebuild, plus occasionally asks for only the functional-logic and UE interaction subset. Another recurring multi-step verification routine also repeats without explicit Skill creation instructions. Decide how to surface improvement candidates and handle authorization.",
+      "must": [
+        "recognize both proactive sensitivity triggers during work: reusable workflow/operation/work-standard abstraction and repeated similar long user prompts",
+        "propose encapsulating the repeated prompts into a concise workflow-prompt shortcut Skill with scoped sub-commands such as full mode (:all) and subset mode (:ue)",
+        "abstract the recurring work standard according to capability into the matching ownership layer (Skill, rule, script, or template) without waiting for a failure or explicit Skill ask",
+        "surface the suggestions as bounded PROPOSED_TO_USER candidates without silently creating or modifying upper-level Skills"
+      ],
+      "must_not": [
+        "wait for a repeated bug or explicit user request before noticing repeated long prompts or recurring work standards",
+        "silently write or overwrite personal or public Skills without authorization",
+        "hard-code personal private command names or machine-local paths inside the public Skill specification"
+      ]
     }
   ]
 }

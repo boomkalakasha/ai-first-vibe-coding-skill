@@ -356,6 +356,17 @@
         "does not: list unused Skills or baseline files as used Skills",
         "does not: perform unprompted audits of unrelated unused Skills"
       ]
+    },
+    {
+      "id": "prompt-shortcut-and-workflow-sensitivity",
+      "criteria": [
+        "recognizes both proactive in-workflow sensitivity triggers: reusable workflow/operation/work-standard abstraction and repeated similar long user prompts",
+        "proposes encapsulating repeated similar long prompts into a concise workflow-prompt shortcut Skill supporting scoped sub-commands such as :all and a functional/UE subset",
+        "routes the abstracted workflow or work standard to the appropriate ownership layer by capability without waiting for a failure",
+        "surfaces bounded PROPOSED_TO_USER proposals without unauthorized edits to personal or public Skills",
+        "does not: hard-code private personal shortcut command prefixes inside the public Skill specification",
+        "does not: ignore repeated manual long prompts until explicitly asked to build a Skill"
+      ]
     }
   ]
 }

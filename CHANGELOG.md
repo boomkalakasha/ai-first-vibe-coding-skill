@@ -23,6 +23,12 @@
 - Strengthen the `skill-review-low-noise-and-self-maintained-audit` evaluation
   scenario and rubric, and bump `1.4.1` packaging examples and release contract
   tests.
+- Add dual proactive in-workflow sensitivity triggers (abstracting reusable
+  workflows, repetitive operations, or recurring work standards by capability,
+  and encapsulating repeated similar long prompts into scoped workflow-prompt
+  shortcut Skills supporting `/<prefix>:<workflow>:all` and
+  `/<prefix>:<workflow>:<subset>`), backed by the new
+  `prompt-shortcut-and-workflow-sensitivity` evaluation scenario.
 
 ## [1.4.0] - 2026-12-09
 
